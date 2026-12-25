@@ -608,3 +608,6 @@ html.dark .m-u11 .colors button{display:flex;align-items:center;gap:6px;padding:
 .calc small{display:block;font-size:13px;font-weight:600;color:var(--mu);margin-top:2px}.ptime small{display:block;font-weight:500;color:var(--mu);font-size:11px}
 .sched0 summary{cursor:pointer;font-weight:750}.schedadd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.schedadd>*{width:100%;min-width:0}.schedadd button{grid-column:1/-1}
 .gamesum{text-align:center}.gamesum p{margin:6px 0 0}.rn .rmin{display:block;white-space:nowrap;margin:0;font-size:12px}
+
+.uclub{border:1px solid var(--ln);border-radius:14px;padding:8px 12px;margin-top:8px}.uclub.on{border-color:var(--acc)}.uclub .uc{display:flex;align-items:center;gap:10px;min-height:40px}.uclub .profile{padding-left:34px;margin-top:2px}.uclub:not(.on) .uc~.profile{opacity:.6}
+@media(max-width:600px){#main .rowcard input[data-tname],#main .rowcard input[data-cname]{flex:1 1 60%;min-width:200px}}
