@@ -626,3 +626,10 @@ html.dark .m-u11 .colors button{display:flex;align-items:center;gap:6px;padding:
 .urole{display:inline-flex;align-items:center;gap:8px}.urole select{min-height:40px;width:auto}
 .reportdlg .dlgbox{max-width:430px;max-height:94vh;overflow:auto}.rpic{min-height:200px;display:grid;place-items:center}.rpic img{width:100%;max-height:60vh;object-fit:contain;border-radius:14px}.rnames{display:flex;align-items:center;gap:10px;margin:12px 0;min-height:40px}.reportdlg .dlgbtns{flex-wrap:wrap}.reportdlg .dlgbtns [hidden]{display:none}
 .viewer .clock{text-align:center}.viewer .scoreboard{margin-top:8px}
+/* Termine */
+body.hasbnav .bnav{grid-template-columns:repeat(5,1fr)}
+.dates .kicker{margin:0;color:var(--acc);font-weight:700;font-size:14px}.dates h2{margin:4px 0 8px}
+.rs{display:flex;gap:6px}.rs i{font-style:normal;font-weight:700;font-size:13px;padding:3px 9px;border-radius:99px;background:var(--s2);color:var(--mu);white-space:nowrap}.rs .y{color:#4ade80}.rs .n{color:#fb8c84}
+.daterow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin-top:8px;padding:10px 12px}.daterow .dd{width:42px;text-align:center;flex:none}.daterow .dd b{display:block;font-size:22px;line-height:1.1}.daterow small{color:var(--mu);font-weight:500}.daterow .dt{flex:1;min-width:0;display:grid;gap:4px}.daterow .res{font-weight:800;font-size:18px}
+.rsvp{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--ln)}.rsvp span{font-weight:600;overflow-wrap:anywhere}.rsvp button{min-height:44px;padding:8px 10px;font-size:14px}.rsvp .y{color:#4ade80}.rsvp .n{color:#fb8c84}html.dark .rsvp button.y{background:#15803d;color:#fff;border-color:#15803d}html.dark .rsvp button.n{background:#b3372f;color:#fff;border-color:#b3372f}
+.rsvp:first-of-type{margin-top:10px}.dates .mode.three{grid-template-columns:repeat(3,1fr)}.dates .mode.three button{padding:8px 4px;font-size:14px}.dates .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dates .two input{width:100%;min-width:0}.dates a{color:var(--acc)}.pastdates summary{cursor:pointer;font-weight:700;min-height:32px}
