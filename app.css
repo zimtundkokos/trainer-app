@@ -595,3 +595,16 @@ html.dark .m-u11 .field-player{border:0}
 .m-u11 .pstrip .free small,.m-u11 .pstrip .free{border-color:#ff9f43}.m-u11 .pstrip .free small{color:#ff9f43;font-weight:800}
 .m-u11 .freehint{margin:8px 0;padding:8px 12px;border-radius:12px;background:#ff9f4326;border:1px solid #ff9f43;font-weight:700;text-align:center}
 .m-u11 .oppline{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px;margin:10px 0;font-weight:650}
+
+/* Version 4: ein oder mehrere Teams, ein Modul für alle */
+.steps.four{grid-template-columns:repeat(4,1fr)}html.dark .steps.four button{flex-direction:column;gap:2px;font-size:12px;min-height:56px}
+.teambar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin:0 0 12px}html.dark .teambar button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:4px;font-size:13px;font-weight:750;border-radius:14px}
+html.dark .teambar button.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--s1))}.teambar i,.m-u11 .colors i{width:16px;height:16px;border-radius:50%;flex:0 0 auto;border:1px solid #8889}
+.m-u11 .colors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 10px}
+html.dark .m-u11 .colors button{display:flex;align-items:center;gap:6px;padding:8px;min-height:42px;font-size:13px;justify-content:flex-start;white-space:nowrap}
+.m-u11 .colors .on{outline:2px solid var(--acc);outline-offset:-2px;font-weight:800}
+.m-u11 .squad .fl{margin:12px 0 0}.m-u11 .squad.target{outline:2px solid var(--gold);cursor:pointer}
+.seg4.two{grid-template-columns:repeat(2,64px)}.seg4.three{grid-template-columns:repeat(3,56px)}
+.calc small{display:block;font-size:13px;font-weight:600;color:var(--mu);margin-top:2px}.ptime small{display:block;font-weight:500;color:var(--mu);font-size:11px}
+.sched0 summary{cursor:pointer;font-weight:750}.schedadd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.schedadd>*{width:100%;min-width:0}.schedadd button{grid-column:1/-1}
+.gamesum{text-align:center}.gamesum p{margin:6px 0 0}.rn .rmin{display:block;white-space:nowrap;margin:0;font-size:12px}
