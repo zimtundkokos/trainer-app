@@ -611,3 +611,18 @@ html.dark .m-u11 .colors button{display:flex;align-items:center;gap:6px;padding:
 
 .uclub{border:1px solid var(--ln);border-radius:14px;padding:8px 12px;margin-top:8px}.uclub.on{border-color:var(--acc)}.uclub .uc{display:flex;align-items:center;gap:10px;min-height:40px}.uclub .profile{padding-left:34px;margin-top:2px}.uclub:not(.on) .uc~.profile{opacity:.6}
 @media(max-width:600px){#main .rowcard input[data-tname],#main .rowcard input[data-cname]{flex:1 1 60%;min-width:200px}}
+
+/* Uebungen */
+.m-tr .stage{position:relative}.m-tr .stage svg,.show .stage svg{border-radius:18px}
+.tl{display:flex;gap:4px;position:absolute;left:12px;right:12px;bottom:10px}.tl i{flex:1;height:5px;border-radius:5px;background:#ffffff44;overflow:hidden}.tl b{display:block;height:100%;width:0;background:#fff;border-radius:5px}
+.fx .cf{animation:cf 1.1s ease-out forwards}@keyframes cf{0%{transform:none;opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+.fx .tor{font:900 1px system-ui,sans-serif;fill:#ffd23a;stroke:#143c22;stroke-width:.12px;paint-order:stroke;animation:tor 1.3s ease-out forwards}@keyframes tor{0%{opacity:0}20%{opacity:1}75%{opacity:1}100%{opacity:0}}
+.fx .wave{fill:none;stroke:#fff;opacity:0;animation:wave 1s ease-out 1}@keyframes wave{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1);opacity:0}}
+/* Papierkorb, Nur ansehen, Bild fuer die Eltern */
+.trash summary{cursor:pointer;font-weight:700;min-height:32px}.trashrow{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--ln)}.trashrow span{flex:1;min-width:0}.trashrow small{display:block;color:var(--muted)}
+.rohint{margin:0 4px 12px;color:var(--muted);font-size:14px}.rolist{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}.rolist div{background:var(--s2);border-radius:12px;padding:12px;font-weight:600}
+.ro #undoBtn,.ro .m-tr [data-tab=plan],.ro .m-tr [data-tab=anw],.ro .m-tr [data-act=toPlan],.ro .m-tr [data-act=savePlan],.ro .m-tr [data-act=newPlan],.ro .m-tr [data-act=autofill],.ro .m-tr [data-pick],.ro .m-tr [data-mv],.ro .m-tr [data-rm],.ro .m-tr [data-dup-plan],.ro .m-tr [data-del-plan]{display:none!important}
+.ro .m-tr #ptitle,.ro .m-tr #pdate,.ro .m-tr .seg,.ro .m-tr #pkids,.ro .m-tr #pfocus,.ro .m-tr [data-min]{pointer-events:none;opacity:.8}
+.urole{display:inline-flex;align-items:center;gap:8px}.urole select{min-height:40px;width:auto}
+.reportdlg .dlgbox{max-width:430px;max-height:94vh;overflow:auto}.rpic{min-height:200px;display:grid;place-items:center}.rpic img{width:100%;max-height:60vh;object-fit:contain;border-radius:14px}.rnames{display:flex;align-items:center;gap:10px;margin:12px 0;min-height:40px}.reportdlg .dlgbtns{flex-wrap:wrap}.reportdlg .dlgbtns [hidden]{display:none}
+.viewer .clock{text-align:center}.viewer .scoreboard{margin-top:8px}

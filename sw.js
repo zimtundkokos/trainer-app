@@ -1,5 +1,5 @@
-const VERSION='202612252200';const CACHE='trainer-'+VERSION;
-const FILES=['./','index.html','app.js?v=202612252200','app.css?v=202612252200','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'];
+const VERSION='202612252214';const CACHE='trainer-'+VERSION;
+const FILES=['./','index.html','app.js?v=202612252214','app.css?v=202612252214','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
