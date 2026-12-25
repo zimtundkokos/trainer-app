@@ -543,3 +543,37 @@ html.dark .more{min-height:40px;min-width:40px;padding:0}
 .saverow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}.saverow .big{flex:0 0 auto}
 .archdetail .tbl{display:block;overflow-x:auto;white-space:nowrap;width:auto;max-width:100%}
 html.dark,html.dark body{overflow-x:hidden}
+
+/* ===== Squadly: Ablauf Dabei → Aufstellung → Spiel ===== */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:sticky;top:62px;z-index:20;padding:0 0 12px;background:linear-gradient(var(--bg) 78%,transparent)}
+html.dark .steps button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:6px 4px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);color:var(--mu);font-size:14px;font-weight:750}
+.steps i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;flex:0 0 auto;border-radius:50%;background:var(--s3);font-size:12px;font-weight:850}
+.steps small{font-size:12px;font-variant-numeric:tabular-nums;color:var(--gold)}
+html.dark .steps button.on{background:color-mix(in srgb,var(--acc) 18%,var(--s1));border-color:var(--acc);color:var(--tx)}
+.steps .on i{background:var(--acc);color:var(--accText)}.steps .ok i{color:var(--acc)}
+html.dark .steps button.off{opacity:.5}
+.m-u11 .between{justify-content:space-between;margin-bottom:10px}.m-u11 .between h2{margin:0}
+.m-u11 .mid{text-align:center}.m-u11 .wide{width:100%}.m-u11 button.wide{margin-bottom:12px}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--ln);font-weight:650}
+.stepper{display:flex;align-items:center;gap:8px}.stepper b,.stepper input{width:62px;text-align:center;font-size:22px;font-weight:850;font-variant-numeric:tabular-nums}
+html.dark .stepper input{min-height:46px;padding:4px;-moz-appearance:textfield}.stepper input::-webkit-inner-spin-button{appearance:none}
+html.dark .stepper button{width:46px;min-height:46px;padding:0;font-size:24px}.stepper small{width:44px;color:var(--mu);font-weight:500;font-size:12px}
+.seg4{display:grid;grid-template-columns:repeat(4,46px);gap:6px}html.dark .seg4 button{min-height:46px;padding:0;font-size:18px;font-weight:800}
+html.dark .seg4 button.on{background:var(--acc);color:var(--accText);border-color:var(--acc)}
+.calc{margin:6px 0 4px;padding:12px;border-radius:14px;background:var(--s2);text-align:center;font-weight:800;font-size:17px;color:var(--acc)}
+.frame{display:flex;align-items:center;justify-content:space-between;gap:10px}.frame div{min-width:0}.frame small{display:block;color:var(--mu);margin-top:3px;font-size:13px}
+.pstrip{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin:0 0 12px}
+.pstrip>*,html.dark .pstrip button{min-height:46px;padding:5px 2px;border-radius:12px;background:var(--s2);border:1px solid var(--ln);color:var(--mu);font-weight:800;font-size:15px;text-align:center}
+.pstrip small{display:block;font-size:11px;font-weight:500;font-variant-numeric:tabular-nums}
+.pstrip>.on,html.dark .pstrip button.on{border-color:var(--acc);color:var(--tx);background:color-mix(in srgb,var(--acc) 16%,var(--s2))}.pstrip>.done small{color:var(--acc)}
+.timer-card .pstrip{margin:10px 0 0}
+.m-u11 .formations{margin-bottom:10px}.m-u11 .bench{margin-bottom:4px}.m-u11 .selbox{min-height:58px}
+.m-u11 .pitch.n9 .field-player,.m-u11 .pitch.n10 .field-player,.m-u11 .pitch.n11 .field-player{width:68px}
+.m-u11 .pitch.live .field-player{width:88px}.m-u11 .pitch.live .field-player .nametag{font-size:14px}
+@media(max-width:450px){.m-u11 .pitch.live .field-player{width:78px}.m-u11 .pitch.live .field-player .nametag{font-size:13px}.m-u11 .pitch.n9 .field-player,.m-u11 .pitch.n10 .field-player,.m-u11 .pitch.n11 .field-player{width:64px!important}}
+.ptime{display:grid;grid-template-columns:minmax(80px,34%) 1fr 48px;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+.ptime span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:650}.ptime i{height:9px;border-radius:6px;background:var(--s3);overflow:hidden}.ptime b{display:block;height:100%;background:var(--acc)}
+.ptime em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--mu)}
+html.dark .m-u11 button.danger{background:transparent;color:var(--red)}
+.gamerow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:8px 0}.gamerow label{display:flex;align-items:center;gap:6px;color:var(--mu);font-size:13px}.gamerow input[type=number]{width:66px;text-align:center}
+html.dark .m-u11 .field-player{border:0}
