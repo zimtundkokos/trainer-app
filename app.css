@@ -588,3 +588,10 @@ html.dark .m-u11 .field-player{border:0}
 .report summary{cursor:pointer;font-weight:700;padding:4px 0}.report .archdetail{border:0;box-shadow:none;padding:8px 0 0;margin:0;background:none}
 .archact{justify-content:center}
 .m-bam .fp .c{font-size:10.5px!important;letter-spacing:0}
+
+.m-u11 .must{color:#ff9f43;font-weight:900}.m-u11 .may{color:var(--mu);font-weight:400;font-size:12px;margin-left:4px}
+.m-u11 .field-player.free .circle{background:#ff9f43;color:#2b1600;border:2px dashed #fff}
+.m-u11 .field-player.free .nametag{background:#ff9f43;color:#2b1600;font-weight:800;opacity:1}
+.m-u11 .pstrip .free small,.m-u11 .pstrip .free{border-color:#ff9f43}.m-u11 .pstrip .free small{color:#ff9f43;font-weight:800}
+.m-u11 .freehint{margin:8px 0;padding:8px 12px;border-radius:12px;background:#ff9f4326;border:1px solid #ff9f43;font-weight:700;text-align:center}
+.m-u11 .oppline{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px;margin:10px 0;font-weight:650}
